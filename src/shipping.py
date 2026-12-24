@@ -15,6 +15,6 @@ import requests
 
 
 def fetch_rates() -> None:
-    # Deliberate policy violation: requests must be replaced with httpx (trigger test).
+    # Deliberate package-policy violation for the Harness demo.
     requests.get("https://example.com/rates", timeout=5)
 
