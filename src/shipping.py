@@ -11,3 +11,9 @@ def quote(grams: int, express: bool = False) -> int:
     cents = 500 + 125 * extra_kilos + (400 if express else 0)
     logger.info("Shipping quote calculated")
     return cents
+import requests
+
+
+def fetch_rates() -> None:
+    requests.get("https://example.com/rates", timeout=5)
+

@@ -1,5 +1,7 @@
 company: {name: Acme}
 project: {name: shipping, team: logistics}
 rules:
+  packages:
+    - {external: requests, internal: httpx, languages: [python], use_cases: [http]}
   logging:
     forbidden: ['print(']
