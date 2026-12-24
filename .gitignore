@@ -1,0 +1,6 @@
+node_modules/
+devguard-report.xml
+devguard-summary.txt
+devguard.sarif
+devguard.json
+__pycache__/

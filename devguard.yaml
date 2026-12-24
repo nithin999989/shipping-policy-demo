@@ -1,0 +1,5 @@
+company: {name: Acme}
+project: {name: shipping, team: logistics}
+rules:
+  logging:
+    forbidden: ['print(']
